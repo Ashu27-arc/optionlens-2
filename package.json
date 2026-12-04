@@ -1,0 +1,19 @@
+{
+  "name": "optionlens-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OptionLens - Full Stack Options Strategy Analyzer",
+  "packageManager": "pnpm@10.13.1",
+  "scripts": {
+    "dev:api": "pnpm --filter optionlens-backend start:dev",
+    "dev:web": "pnpm --filter optionlens-frontend dev",
+    "build:engine": "pnpm --filter @optionlens/engine build",
+    "build:api": "pnpm --filter optionlens-backend build",
+    "build:web": "pnpm --filter optionlens-frontend build",
+    "build": "pnpm build:engine && pnpm build:api && pnpm build:web",
+    "test:engine": "pnpm --filter @optionlens/engine test",
+    "test:api": "pnpm --filter optionlens-backend test",
+    "test": "pnpm test:engine && pnpm test:api",
+    "lint": "pnpm --filter optionlens-backend lint && pnpm --filter optionlens-frontend lint"
+  }
+}

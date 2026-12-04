@@ -1,0 +1,4 @@
+packages:
+  - "optionlens-backend"
+  - "optionlens-frontend"
+  - "packages/*"
